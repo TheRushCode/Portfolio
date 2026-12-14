@@ -1,0 +1,13 @@
+{
+  "include": ["src/contracts.ts", "src/projects.ts"],
+  "compilerOptions": {
+    "strict": true,
+    "module": "NodeNext",
+    "skipLibCheck": true,
+    "outDir": "dist",
+    "rootDir": "src",
+    "target": "ES2022",
+    "declaration": true,
+    "moduleResolution": "NodeNext"
+  }
+}

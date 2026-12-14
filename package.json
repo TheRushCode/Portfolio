@@ -1,0 +1,60 @@
+{
+  "name": "therushcode-portfolio",
+  "private": true,
+  "workspaces": [
+    "frontend",
+    "backend",
+    "shared"
+  ],
+  "scripts": {
+    "seed:admin": "tsx --env-file-if-exists=backend/.env scripts/setup.ts --admin",
+    "lint": "eslint backend frontend shared scripts tests api *.ts *.js",
+    "check:env": "tsx --env-file-if-exists=backend/.env scripts/setup.ts --check",
+    "build": "npm run build -w shared && npm run build -w backend && npm run build -w frontend && tsx scripts/prerender.ts",
+    "test:integration": "vitest run backend",
+    "seed": "tsx --env-file-if-exists=backend/.env scripts/setup.ts",
+    "dev:frontend": "npm run dev -w frontend",
+    "test:e2e": "playwright test",
+    "dev:backend": "npm run dev -w backend",
+    "typecheck": "tsc --noEmit -p shared && tsc --noEmit -p backend && tsc --noEmit -p frontend && tsc -p tsconfig.tools.json",
+    "test": "vitest run",
+    "test:unit": "vitest run shared frontend",
+    "format:check": "prettier --check backend frontend shared scripts tests docs api *.json *.ts *.js .github render.yaml README.md",
+    "format": "prettier --write backend frontend shared scripts tests docs api *.json *.ts *.js .github render.yaml README.md",
+    "dev": "concurrently -k \"npm run dev:backend\" \"npm run dev:frontend\"",
+    "images:optimize": "tsx scripts/optimize-images.ts"
+  },
+  "devDependencies": {
+    "@axe-core/playwright": "^4.14.1",
+    "@eslint/js": "^10.0.1",
+    "@playwright/test": "^1.66.0",
+    "@tailwindcss/vite": "^4.3.5",
+    "@testing-library/jest-dom": "^8.0.0",
+    "@testing-library/react": "^16.3.3",
+    "@types/cookie-parser": "^1.4.10",
+    "@types/cors": "^2.8.19",
+    "@types/express": "^5.0.6",
+    "@types/jsonwebtoken": "^9.0.10",
+    "@types/multer": "^2.3.0",
+    "@types/node": "^26.6.12",
+    "@types/react": "^19.3.3",
+    "@types/react-dom": "^19.3.0",
+    "@types/supertest": "^7.2.1",
+    "concurrently": "^10.1.0",
+    "eslint": "^10.17.0",
+    "jsdom": "^29.1.1",
+    "mongodb-memory-server": "^12.0.0",
+    "prettier": "^3.10.2",
+    "sharp": "^0.35.6",
+    "supertest": "^7.3.2",
+    "tailwindcss": "^4.3.5",
+    "tsx": "^4.23.16",
+    "typescript": "~6.0.0",
+    "typescript-eslint": "^8.75.0",
+    "vitest": "^5.1.2"
+  },
+  "type": "module",
+  "engines": {
+    "node": ">=24 <25"
+  }
+}

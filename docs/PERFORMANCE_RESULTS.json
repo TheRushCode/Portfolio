@@ -1,0 +1,7 @@
+{
+  "measuredAt": "2026-12-14T06:42:59.474Z",
+  "environment": "Local Vite development server with isolated MongoDB, headless Edge, 1280x720 viewport, no CPU or network throttling",
+  "domContentLoadedMs": 600,
+  "loadMs": 615.4000000953674,
+  "firstContentfulPaintMs": 952
+}
