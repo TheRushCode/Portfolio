@@ -32,6 +32,46 @@
   --primary: #6d28d9;
   --error: #b91c1c;
 }
+
+
+
+
+
+
+:root {
+  color-scheme: dark;
+  --bg: #000000;          /* Pure Pitch Black */
+  --surface: #09090b;
+  --card: #101012;
+  --elevated: #18181b;
+  --text: #fafafa;
+  --secondary: #d4d4d8;
+  --muted: #888891;
+  --border: #242429;
+  --accent: #60a5fa;      /* Crisp Blue */
+  --cyan: #e4e4e7;        /* Silver Gradient End */
+  --primary: #2563eb;     /* Royal Blue */
+  --error: #f87171;
+}
+:root[data-theme='light'] {
+  color-scheme: light;
+  --bg: #fafafa;
+  --surface: #f4f4f5;
+  --card: #ffffff;
+  --elevated: #ffffff;
+  --text: #09090b;
+  --secondary: #3f3f46;
+  --muted: #71717a;
+  --border: #e4e4e7;
+  --accent: #1d4ed8;
+  --cyan: #27272a;
+  --primary: #1d4ed8;
+  --error: #dc2626;
+}
+
+
+
+
 * {
   box-sizing: border-box;
 }
